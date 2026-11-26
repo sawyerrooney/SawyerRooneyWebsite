@@ -1,5 +1,5 @@
 # SawyerRooneyWebsite
-[Website for Sawyer Rooney](https://sawyerr-mit.github.io/SawyerRooneyWebsite/)
+[Website for Sawyer Rooney](https://sawyerrooney.github.io/SawyerRooneyWebsite/)
 
 Liquid-glass portfolio over a blue-violet backdrop. Plain HTML, CSS and JS with no build step.
 
